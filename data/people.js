@@ -6,7 +6,7 @@
    To REMOVE someone (e.g. they graduated): delete their { ... } block,
    then add them to the Alumni list in index.html (search "alum-list").
 
-   group ....... one of:  "pi"  "postdoc"  "grad"  "staff"
+   group ....... one of:  "pi"  "postdoc"  "grad"  "undergrad"  "staff"
    photo ....... a file in images/people/  (square-ish photos look best)
    photoBackup . optional; used only if "photo" is missing. Safe to delete
                  once the photo file exists.
@@ -104,6 +104,13 @@ window.LAB_PEOPLE = [
     role: "Graduate Student",
     photo: "images/people/mikaela-wilson.jpg",
     bio: "Mikaela grew up in Texas and rural Louisiana with her Cajun family. After her B.S. at St. Edward's University in Austin she worked on a range of projects — foraging behavior of red harvester ants with Deborah Gordon at Stanford, neurodegenerative disease in Ilya Bezprozvanny's lab at UT Southwestern, and aging in neural stem cells in Anne Brunet's lab at Stanford. She joined the lab in 2023 to combine animal behavior and neurobiology in asking how we define sleep and its function in the brain. Outside lab she loves insects, fieldwork, teaching, and the next great pun."
+  },
+  {
+    group: "undergrad",
+    name: "Eva Luz Pombo",
+    role: "Undergraduate Student \u00b7 she/her",
+    photo: "images/people/eva-luz-pombo.jpg",
+    bio: "Eva grew up in Phoenix, Arizona, but she considers herself an honorary Tucsonan. In Tucson, Eva spent summers hiking in the monsoon-drenched desert and falling in love with research in the Madhavan Lab at the University of Arizona, where she studied neuroinflammation in a mouse model of Parkinson\u2019s disease. Driven by her interest in neurodegeneration and experiences with patients at Arizona\u2019s Hospice of the Valley, Eva hopes to study the resilience of brain circuitry in the Clandinin lab. Outside of the lab, Eva enjoys playing violin duets with friends and making croquetas with her Abuela."
   },
   {
     group: "staff",

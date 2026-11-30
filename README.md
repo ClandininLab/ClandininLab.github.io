@@ -106,7 +106,7 @@ if you still see the old version).
    `jane-doe.jpg`. Square-ish photos around 600×600 px look best.
 2. **Details:** open `data/people.js`, click ✏️, copy an existing `{ … },` block,
    paste it where the person should appear, and change `group`
-   (`"pi"`, `"postdoc"`, `"grad"` or `"staff"`), `name`, `role`, `photo`
+   (`"pi"`, `"postdoc"`, `"grad"`, `"undergrad"` or `"staff"`), `name`, `role`, `photo`
    (e.g. `"images/people/jane-doe.jpg"`), and `bio`. You can delete the
    `photoBackup` line for new people.
 

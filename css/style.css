@@ -673,3 +673,61 @@
   .p-hero h1{max-width:none;}
   .p-hero-text>p:last-child{max-width:68ch;font-size:1.22rem;}
   .p-hero-in{padding-top:6.2rem;} @media(max-width:900px){ .p-hero-in{padding-top:4.4rem;} }
+  /* ---------- FIX: pillar titles no longer collide with their underline when they wrap ---------- */
+  .pillar h3{line-height:1.3;}
+  .pillar-link{border-bottom:0;padding-bottom:0;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:1px;text-underline-offset:.22em;text-decoration-skip-ink:auto;}
+  .pillar-link:hover{text-decoration-color:var(--sage-deep);}
+  @media(max-width:620px){
+    .pillar{grid-template-columns:1fr;gap:.3rem;padding:1.4rem 1.3rem;}
+    .pillar .num{font-size:1.5rem;}
+    .pillar h3{font-size:1.32rem;}
+  }
+  /* ---------- Join page links ---------- */
+  .join-links{display:flex;flex-direction:column;gap:.45rem;margin-top:1.1rem;}
+  .join-links a{align-self:flex-start;font-size:.9rem;color:var(--sage-deep);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:.2em;transition:.2s;}
+  .join-links a:hover{color:var(--ink);text-decoration-color:var(--ink);}
+  /* ---------- Pillar figures: one consistent frame, top-aligned with the text ---------- */
+  .p-sec-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-auto-rows:auto;align-items:start;gap:3rem;}
+  details.p-sec .p-sec-grid:not(.p-sec-grid-solo){margin-bottom:.6rem;}
+  .p-fig{contain:none;min-height:0;position:static;display:block;width:100%;max-width:440px;justify-self:end;}
+  .p-fig figcaption{position:static;margin-top:.6rem;}
+  .p-media{width:100%;aspect-ratio:4/3;flex:none;padding:16px;display:flex;align-items:center;justify-content:center;}
+  .p-media img{width:100%;height:100%;object-fit:contain;max-width:none;}
+  .p-media-video{padding:0;}
+  .p-media-video video{width:100%;height:100%;object-fit:contain;}
+  /* very wide figures: full width under the text */
+  .p-sec-grid:has(.p-fig-wide){grid-template-columns:minmax(0,1fr);gap:1.6rem;}
+  .p-sec-grid:has(.p-fig-wide) .p-sec-text{max-width:72ch;}
+  .p-fig-wide{max-width:960px;justify-self:start;}
+  .p-fig-wide .p-media{aspect-ratio:auto;padding:18px 20px;}
+  .p-fig-wide .p-media img{height:auto;}
+  @media(max-width:900px){
+    .p-sec-grid{grid-template-columns:1fr;gap:1.4rem;}
+    .p-fig{max-width:520px;justify-self:start;}
+    .p-media img,.p-media video{max-height:none;}
+  }
+  /* ---------- Join page: buttons aligned along the bottom of each card ---------- */
+  .join-card{display:flex;flex-direction:column;}
+  .join-card p{flex:1;}
+  .join-links{flex-direction:row;flex-wrap:wrap;gap:.5rem;margin-top:1.3rem;padding-top:1.1rem;border-top:1px solid var(--hair);}
+  .join-links a.jbtn{align-self:auto;display:inline-flex;align-items:center;font-size:.8rem;font-weight:500;line-height:1.2;padding:.5rem .95rem;border-radius:999px;border:1px solid var(--sage-deep);color:var(--sage-deep);background:transparent;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s,transform .2s;}
+  .join-links a.jbtn:hover{background:rgba(77,87,39,.1);transform:translateY(-1px);}
+  .join-links a.jbtn-main{background:var(--sage-deep);color:var(--paper);}
+  .join-links a.jbtn-main:hover{background:#3d4520;color:var(--paper);}
+  .join-links a.jbtn[target="_blank"]::after{content:"\2197";margin-left:.35rem;font-size:.85em;opacity:.8;}
+  .join-more{flex-basis:100%;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:.1rem;}
+  .join-banner-top{margin-top:2.2rem;}
+  .join-banner-top + .join-grid{margin-top:1.6rem;}
+  /* page intros: use the full content width instead of a narrow column */
+  .page .stagger .lead{max-width:none;}
+  .page .stagger h1{max-width:none;}
+  .hero .lead{max-width:62ch;}
+  .p-hero-text>p:last-child{max-width:none;}
+  .tool-insite p{max-width:none;}
+  /* Join cards: a single "Learn more" button */
+  .join-links{border-top:0;padding-top:0;margin-top:1.4rem;}
+  .join-btn{font-size:.82rem;padding:.6rem 1.25rem;background:var(--sage-deep);border-color:var(--sage-deep);color:var(--paper);}
+  .join-btn::after{content:" \2197";}
+  .join-btn:hover{background:#3d4520;}
+  .join-links a.join-btn{color:var(--paper);text-decoration:none;font-size:.82rem;align-self:flex-start;}
+  .join-links a.join-btn:hover{color:var(--paper);background:#3d4520;}
